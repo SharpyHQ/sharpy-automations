@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the setups
+    url: https://getsharpy.com/automations
+    about: Every setup, sorted by role, with a quiz that writes one request from your answers.
